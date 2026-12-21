@@ -1,0 +1,82 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    word-break: keep-all;
+}
+
+section {
+    width: 100vw;
+    height: 100vh;
+}
+
+.blind {
+    background-color: rgb(247, 235, 155);
+    position: absolute;
+    width: 100vw;
+    height: 5vh;
+}
+
+.bed {
+    background-color: rgb(255, 220, 144);
+    width: 40vw;
+    height: 40vh;
+    position: absolute;
+    margin: 10vh 0vw;
+}
+
+.stuff {
+    background-color: rgb(255, 220, 144);
+    width: 10vw;
+    height: 19vh;
+    position: absolute;
+    margin: 51vh 0vw;
+}
+
+.clothes1 {
+    background-color: rgb(242, 216, 231);
+    width: 33vw;
+    height: 20vh;
+    position: absolute;
+    margin: 80vh 0vw;
+}
+
+.makeup {
+    background-color: rgb(173, 173, 173);
+    width: 20vw;
+    height: 16vh;
+    position: absolute;
+    margin: 80vh 34vw;
+}
+
+.clothes2 {
+    background-color: rgb(242, 216, 231);
+    width: 15vw;
+    height: 20vh;
+    position: absolute;1
+    margin: 10vh 85vw;
+}
+
+.desk {
+    background-color: rgb(242, 216, 231);
+    width: 20vw;
+    height: 40vh;
+    position: absolute;
+    margin: 35vh 80vw;
+}
+
+.mirror {
+    background-color: rgb(173, 173, 173);
+    width: 20vw;
+    height: 3vh;
+    position: absolute;
+    margin: 97vh 34vw;
+}
+
+.printer {
+    background-color: rgb(86, 105, 129);
+    width: 10vw;
+    height: 20vh;
+    position: absolute;
+    margin: 80vh 90vw;
+}
